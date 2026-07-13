@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div class="overflow-x-hidden min-h-screen relative">
     <!-- Main Content with padding for fixed navbar -->
     <main class="pt-20">
       <!-- Background Blobs -->
@@ -22,7 +22,7 @@
           <!-- Left Column - Image & Social -->
           <div class="lg:col-span-1">
             <div class="lg:sticky lg:top-24">
-              <div class="relative overflow-hidden rounded-3xl aspect-square mb-6 shadow-2xl mx-auto max-w-sm lg:max-w-none">
+              <div class="relative overflow-hidden rounded-[2rem] aspect-square mb-6 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.1)] dark:shadow-none dark:border dark:border-dark-border mx-auto max-w-sm lg:max-w-none">
                 <img :src="member.image" :alt="member.name" class="w-full h-full object-cover">
               </div>
               
@@ -43,24 +43,24 @@
 
           <!-- Right Column - Bio Data -->
           <div class="lg:col-span-2">
-            <div class="bg-white dark:bg-dark-card rounded-3xl p-6 md:p-8 shadow-card dark:border dark:border-gray-800">
-              <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-white mb-2">{{ member.name }}</h1>
-              <p class="text-xl text-brand dark:text-brand-light font-semibold mb-6">{{ member.role }}</p>
+            <div class="bg-white dark:bg-dark-card rounded-[2.5rem] p-8 md:p-10 shadow-sm dark:shadow-none border border-gray-100 dark:border-dark-border">
+              <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold font-display text-gray-900 dark:text-white mb-2">{{ member.name }}</h1>
+              <p class="text-xl text-gray-500 dark:text-gray-400 font-medium mb-8">{{ member.role }}</p>
               
               <!-- Bio -->
-              <div class="mb-8">
-                <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Tentang</h2>
+              <div class="mb-10">
+                <h2 class="text-2xl font-bold font-display text-gray-900 dark:text-white mb-4">Tentang</h2>
                 <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-base md:text-lg">{{ member.bio }}</p>
               </div>
 
               <!-- Expertise -->
-              <div class="mb-8">
-                <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Keahlian</h2>
+              <div class="mb-10">
+                <h2 class="text-2xl font-bold font-display text-gray-900 dark:text-white mb-4">Keahlian</h2>
                 <div class="flex flex-wrap gap-3">
                   <span 
                     v-for="skill in member.expertise" 
                     :key="skill"
-                    class="px-4 py-2 bg-brand-50 dark:bg-brand-dark/30 border border-brand-100 dark:border-brand-dark text-brand dark:text-brand-light rounded-full text-sm font-semibold"
+                    class="px-5 py-2.5 bg-gray-50 dark:bg-[#0c0c0e] border border-gray-200 dark:border-dark-border text-gray-700 dark:text-gray-300 rounded-full text-sm font-medium"
                   >
                     {{ skill }}
                   </span>
@@ -69,29 +69,29 @@
 
               <!-- Achievements -->
               <div>
-                <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Pencapaian</h2>
-                <ul class="space-y-3">
+                <h2 class="text-2xl font-bold font-display text-gray-900 dark:text-white mb-4">Pencapaian</h2>
+                <ul class="space-y-4">
                   <li 
                     v-for="(achievement, index) in member.achievements" 
                     :key="index"
-                    class="flex items-start gap-3"
+                    class="flex items-start gap-4"
                   >
-                    <div class="w-6 h-6 rounded-full bg-brand flex items-center justify-center text-white flex-shrink-0 mt-0.5">
-                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    <div class="w-7 h-7 rounded-full bg-brand/10 dark:bg-brand/20 flex items-center justify-center text-brand dark:text-brand-light flex-shrink-0 mt-0.5">
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
                     </div>
-                    <span class="text-gray-600 dark:text-gray-400 text-base md:text-lg">{{ achievement }}</span>
+                    <span class="text-gray-700 dark:text-gray-300 text-base md:text-lg font-medium">{{ achievement }}</span>
                   </li>
                 </ul>
               </div>
             </div>
 
             <!-- Contact CTA -->
-            <div class="mt-8 bg-gradient-to-r from-brand to-brand-light rounded-3xl p-6 md:p-8 text-white text-center">
-              <h3 class="text-2xl font-bold mb-2">Tertarik bekerjasama?</h3>
-              <p class="mb-6 opacity-90 text-sm md:text-base">Jangan ragu untuk menghubungi {{ member.name }}</p>
+            <div class="mt-8 bg-gray-900 dark:bg-white rounded-[2rem] p-8 md:p-10 text-white dark:text-gray-900 text-center shadow-xl">
+              <h3 class="text-3xl font-bold font-display mb-3">Tertarik bekerjasama?</h3>
+              <p class="mb-8 opacity-80 text-sm md:text-base">Jangan ragu untuk menghubungi {{ member.name }}</p>
               <a 
                 :href="`mailto:${member.social.email}`"
-                class="inline-block bg-white text-brand px-8 py-3 rounded-full font-semibold hover:shadow-xl transition-all transform hover:-translate-y-1"
+                class="inline-block bg-brand text-white px-8 py-4 rounded-full font-semibold shadow-glow hover:bg-brand-light transition-all transform hover:-translate-y-1"
               >
                 Kirim Email
               </a>
@@ -113,12 +113,12 @@
 </template>
 
 <script setup lang="ts">
-import { getTeamMemberById } from '~/data/team';
+import { getTeamMemberBySlug } from '~/data/team';
 import { useSEO } from '~/composables/useSEO';
 
 const route = useRoute();
-const memberId = parseInt(route.params.id as string);
-const member = getTeamMemberById(memberId);
+const memberSlug = route.params.slug as string;
+const member = getTeamMemberBySlug(memberSlug);
 
 // Initialize theme and scroll reveal
 const { initializeTheme } = useDarkMode();
@@ -135,15 +135,37 @@ if (member) {
   setSEOMeta(
     `${member.name} - ${member.role}`,
     member.bio,
-    `/images/team/${member.id}.jpg`,
-    `https://your-domain.com/team/${member.id}`
+    member.image,
+    `https://taskify-opensource.vercel.app/team/${member.slug}`
   );
+
+  // Structured Data / JSON-LD for Google Rich Snippets
+  useHead({
+    script: [
+      {
+        type: 'application/ld+json',
+        innerHTML: JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Person',
+          name: member.name,
+          jobTitle: member.role,
+          description: member.bio,
+          image: `https://taskify-opensource.vercel.app${member.image}`,
+          url: `https://taskify-opensource.vercel.app/team/${member.slug}`,
+          sameAs: [
+            member.social.twitter,
+            member.social.linkedin
+          ].filter(url => url && url !== '#')
+        })
+      }
+    ]
+  });
 } else {
   setSEOMeta(
     'Team Member Not Found',
     'Team member profile not found',
     '/images/og-not-found.jpg',
-    'https://your-domain.com/team/not-found'
+    'https://taskify-opensource.vercel.app/team/not-found'
   );
 }
 </script>

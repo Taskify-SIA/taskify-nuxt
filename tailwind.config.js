@@ -23,25 +23,28 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+        sans: ['"Inter"', 'sans-serif'],
+        display: ['"Outfit"', 'sans-serif'],
       },
       colors: {
         brand: {
-          DEFAULT: '#4900c7',
-          light: '#6c2bd9',
-          dark: '#350091',
-          50: '#f5f3ff',
-          100: '#ede9fe',
+          DEFAULT: '#7000FF',
+          light: '#9E47FF',
+          dark: '#4A00B3',
+          50: '#F5F0FF',
+          100: '#E8D9FF',
         },
         dark: {
-          bg: '#0f172a',
-          card: '#1e293b',
-          text: '#cbd5e1'
+          bg: '#050505',
+          card: '#0c0c0e',
+          border: '#1a1a1d',
+          text: '#e2e2e2'
         }
       },
       boxShadow: {
-        'glow': '0 0 20px rgba(73, 0, 199, 0.15)',
-        'card': '0 10px 30px -5px rgba(0, 0, 0, 0.04)',
+        'glow': '0 0 30px rgba(112, 0, 255, 0.25)',
+        'card': '0 10px 40px -10px rgba(0, 0, 0, 0.08)',
+        'card-dark': '0 10px 40px -10px rgba(0, 0, 0, 0.5)',
       }
     },
   },
