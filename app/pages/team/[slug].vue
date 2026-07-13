@@ -133,7 +133,7 @@ onMounted(() => {
 // Set SEO meta tags
 if (member) {
   setSEOMeta(
-    `${member.name} - ${member.role}`,
+    `${member.name}`,
     member.bio,
     member.image,
     `https://taskify-opensource.vercel.app/team/${member.slug}`
