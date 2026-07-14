@@ -61,7 +61,7 @@ export const teamMembers = [
         slug: 'aura-iftitah',
         name: 'Aura Iftitah',
         role: 'UI/UX Designer',
-        image: '/images/cewek.jpg',
+        image: '/images/auraa.png',
         bio: 'Saya adalah Aura Iftita, UI/UX Designer di MK OpenSource. Saya memiliki pengalaman 3 tahun di Dunia freelance dan terus belajar untuk menjadi lebih baik.',
         expertise: ['Figma', 'Adobe XD', 'canva'],
         social: {
